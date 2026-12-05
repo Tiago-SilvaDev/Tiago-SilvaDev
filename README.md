@@ -24,4 +24,4 @@ Em busca de oportunidades em desenvolvimento, com foco em aprender e evoluir a m
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tiagoandrade1682@gmail.com)
 
-> "Nada neste mundo supera a boa e velha persistência. O talento não supera... O mundo está cheio de pessoas talentosas fracassadas. A persistência e a determinação por si sós são poderosas."
+
