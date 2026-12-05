@@ -2,7 +2,7 @@
 
 Estudante de Ciência da Computação na UDF, focado em criar soluções tecnológicas eficientes e em constante evolução.
 
-Apaixonado por programação, lógica e desenvolvimento de software, transformo ideias em código utilizando tecnologias como Java, Spring Boot, Angular, TypeScript, Git e Linux.
+Apaixonado por programação, lógica e desenvolvimento de software, transformo ideias em código utilizando tecnologias como Java, Spring Boot, Angular, TypeScript, Python, SQL, MySQL, Git e Linux.
 
 ## Tecnologias
 
@@ -10,12 +10,15 @@ Apaixonado por programação, lógica e desenvolvimento de software, transformo 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ## Objetivo
 
-Em busca de oportunidades em desenvolvimento, com foco em aprender e evoluir a cada projeto.
+Em busca de oportunidades em desenvolvimento, com foco em aprender e evoluir a minhas habilidades.
 
 ## Contato
 
